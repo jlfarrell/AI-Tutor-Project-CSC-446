@@ -1,0 +1,7 @@
+openai==2.30.0
+openai-agents==0.13.4
+langchain-openai==1.1.12
+chromadb
+python-dotenv==1.2.2
+tqdm==4.67.3
+pydantic==2.12.5
